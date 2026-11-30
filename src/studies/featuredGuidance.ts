@@ -22,19 +22,19 @@ export const featuredGuidance: Partial<Record<string, { webApplication: Copy; co
     commonMistake: { en: 'A transparent dialog over a busy image lets background edges compete with the dialog controls.', ko: '복잡한 이미지 위에 투명한 대화상자를 놓으면 배경의 경계선과 조작 요소가 시각적으로 뒤섞인다.' },
   },
   'ui-focus': {
-    webApplication: { en: 'Tab through a checkout form and verify the focused control has a visible outline on both light and dark surfaces.', ko: '결제 폼을 Tab 키로 이동해 보며 밝은 배경과 어두운 배경 모두에서 포커스 테두리가 잘 보이는지 확인한다.' },
+    webApplication: { en: 'Start at the first field of a checkout form and complete the task with Tab, Shift+Tab, and Enter. Check whether the outline remains visible inside a dark order summary and whether a sticky footer ever covers the focused control. If it does, adjust the scrolling offset and repeat the task.', ko: '결제 폼의 첫 입력란부터 Tab, Shift+Tab, Enter만으로 작업을 끝내 본다. 어두운 주문 요약 영역에서도 테두리가 보이는지, 화면 아래에 붙은 푸터가 포커스된 버튼을 가리지 않는지 확인한다. 가려지면 스크롤 여유 공간을 조정하고 같은 작업을 다시 해 본다.' },
     commonMistake: { en: 'Removing the browser focus outline and giving only the mouse hover state a replacement.', ko: '브라우저 기본 포커스 테두리를 없앤 뒤 마우스 호버 상태에만 대체 표시를 넣는 것.' },
   },
   'ui-empty-state': {
-    webApplication: { en: 'In a saved articles list, use “No saved articles yet” and link to Browse. For filtered results, offer Clear filters instead.', ko: '저장한 글이 없으면 “아직 저장한 글이 없어요”와 둘러보기 링크를 제공한다. 필터 결과가 없을 때는 필터 지우기를 제공한다.' },
+    webApplication: { en: 'In a saved articles list, a first-time visitor sees “No saved articles yet” and a Browse link. A reader whose filters return zero matches sees “No articles match these filters” and a Clear filters action. Test both states from the same page and check whether each action restores a useful path.', ko: '저장 목록에 처음 온 사람에게는 “아직 저장한 글이 없어요”와 둘러보기 링크를 보여 준다. 필터 때문에 결과가 없는 경우에는 “이 조건에 맞는 글이 없어요”와 필터 지우기 버튼을 보여 준다. 같은 화면에서 두 상황을 각각 재현해 다음 행동으로 이어지는지 확인한다.' },
     commonMistake: { en: 'Using one message for an empty collection, a loading failure, and a search with no matches.', ko: '저장 항목 없음, 로딩 실패, 검색 결과 없음에 모두 같은 메시지를 쓰는 것.' },
   },
   'ux-error-recovery': {
-    webApplication: { en: 'If payment fails, preserve the cart and shipping fields, explain what happened, and return focus to the next available action.', ko: '결제가 실패하면 장바구니와 배송 정보를 보존한다. 실패 이유를 설명한 뒤 다음에 할 수 있는 행동으로 포커스를 옮긴다.' },
+    webApplication: { en: 'In a checkout prototype, simulate a declined payment and a timeout after submission. After a decline, keep cart and shipping details and offer another payment method. After a timeout, check the order status before offering retry. Verify that both paths end with one confirmed order at most.', ko: '결제 프로토타입에서 결제 거절과 제출 후 응답 시간 초과를 각각 재현한다. 거절이면 장바구니와 배송 정보를 유지하고 다른 결제 수단을 제공한다. 응답 시간이 초과되면 재시도를 제안하기 전에 주문 상태를 확인한다. 두 경로 모두 주문이 최대 한 건만 확정되는지 검증한다.' },
     commonMistake: { en: 'Resetting the form on failure and making someone re-enter details they already provided.', ko: '실패 시 폼을 초기화해 이미 제공한 정보를 사용자에게 다시 입력하게 하는 것.' },
   },
   'ux-usability-testing': {
-    webApplication: { en: 'Ask participants to reschedule an appointment in a prototype. Record where they hesitate or go back before showing them the intended route.', ko: '참가자에게 프로토타입에서 예약 시간을 변경해 달라고 한다. 의도한 경로를 알려주기 전에 어디서 망설이거나 뒤로 가는지 기록한다.' },
+    webApplication: { en: 'Give participants a confirmation email and ask them to move an appointment to Friday afternoon. Record where they first click, whether they complete the change unaided, and whether they can state the new time. If several miss the rescheduling link, revise its label and run the same task with new participants.', ko: '참가자에게 예약 확인 이메일을 보여 주고 예약을 금요일 오후로 바꿔 달라고 한다. 첫 클릭 위치, 도움 없이 변경을 마쳤는지, 새 시간을 정확히 말할 수 있는지 기록한다. 여러 사람이 변경 링크를 놓치면 라벨을 고치고 새로운 참가자에게 같은 과제를 준다.' },
     commonMistake: { en: 'Saying “Tap the calendar icon” in the task prompt gives away the interaction you are trying to test.', ko: '과제 설명에 “달력 아이콘을 누르세요”라고 쓰면 찾을 수 있는지 검증하려던 조작을 미리 알려주게 된다.' },
   },
   'material-glass': {
