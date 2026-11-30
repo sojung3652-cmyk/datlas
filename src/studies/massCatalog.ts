@@ -1,6 +1,7 @@
 import type { Category, Example, Study } from '../studies'
 import { atlasStudies } from './atlasStudies.mass'
 import { massConcepts } from './massConcepts'
+import { featuredGuidance } from './featuredGuidance'
 
 export const categoryNames = {
   typography: 'Typography', layout: 'Layout', perception: 'Perception',
@@ -86,7 +87,7 @@ export const massContent = new Map(entries.map((entry) => {
   const related = entries.filter((item) => item !== entry && item.family === entry.family && item.group === entry.group)
     .sort((a, b) => Math.abs(entries.indexOf(a) - entries.indexOf(entry)) - Math.abs(entries.indexOf(b) - entries.indexOf(entry)))
     .slice(0, 3).map(studyId)
-  return [studyId(entry), { ...entry, concept, principle, webApplication, commonMistake, related }] as const
+  return [studyId(entry), { ...entry, concept, principle, webApplication, commonMistake, ...featuredGuidance[entry.id], related }] as const
 }))
 
 export function mergeMassStudies(existing: readonly Study[]): Study[] {
